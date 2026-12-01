@@ -4,64 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="주제를 입력하면 인스타그램 카드뉴스를 만드는 페이지">
+<meta name="description" content="주제와 핵심키워드로 인스타그램 카드뉴스를 만드는 페이지">
 <title>카드뉴스생성기 | SK부동산</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Public+Sans:wght@400;600;700&family=Noto+Sans+KR:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block">
-<link rel="stylesheet" href="assets/site.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=8">
 </head>
 <body>
 <header class="top"><div class="in bar"><a class="logo" href="index.html#agent"><i><span class="ms " aria-hidden="true">domain</span></i><span><b>SK부동산</b><small>관악구 공인중개사사무소</small></span></a>
 <nav class="menu" aria-label="주 메뉴"><a href="index.html#agent">중개사 소개</a><a href="index.html#listings">추천매물</a><a href="index.html#service">중개 서비스</a><a href="index.html#market">시장 브리핑</a><a href="index.html#fee">중개보수</a><a href="index.html#news">동네뉴스</a><a href="index.html#reference">참고자료</a><a href="index.html#faq">FAQ</a><a href="index.html#visit">오시는 길</a><a href="blog-studio.html">블로그스튜디오</a><a href="card-news.html" aria-current="page">카드뉴스생성기</a></nav>
 <div class="cta"><a class="btn a" href="index.html#consult">상담 문의</a></div></div></header>
 <main>
-<section class="st-top"><div class="in"><h1>카드뉴스생성기</h1><p>주제를 입력하면 인스타그램용 카드뉴스 이미지와 게시글 문구를 만듭니다. 이미지를 저장해 인스타그램에 올리세요.</p></div></section>
+<section class="st-top"><div class="in"><h1>카드뉴스생성기</h1><p>주제와 핵심키워드를 넣으면 넘겨 보고, 저장하고, 공유하기 좋은 순서로 인스타그램 카드뉴스와 게시글 문구를 만듭니다. 색상은 직접 고를 수 있습니다.</p></div></section>
 <section style="padding-block:40px"><div class="in work"><form class="card f side" id="gf">
 <div><label for="topic">주제</label><input id="topic" required maxlength="60" placeholder="예: 전세보증금 지키는 법"></div><div class="chips"><button type="button">전세보증금 지키는 법</button><button type="button">원룸 계약 체크리스트</button><button type="button">상가 계약 전 확인사항</button><button type="button">중개보수 계산 방법</button><button type="button">주택 임대차 신고 안내</button></div>
-<div class="opt"><div><label for="count">장수</label><select id="count"><option>5</option><option selected>6</option><option>8</option><option>10</option></select></div><div><label for="size">크기</label><select id="size"><option value="1350">세로 4:5</option><option value="1080">정사각 1:1</option></select></div></div><div><label for="theme">디자인</label><select id="theme"><option value="navy">남색</option><option value="sign">간판 노랑</option><option value="white">흰색</option></select></div>
+<div><label for="kws">핵심키워드 <span class="small" style="font-weight:400">(쉼표로 구분, 첫 번째가 대표)</span></label><input id="kws" maxlength="100" placeholder="예: 관악구 전세, 전세보증금"></div>
+<div class="opt"><div><label for="tone">말투</label><select id="tone"><option value="pro">전문적으로</option><option value="friendly">친근하게 (해요체)</option><option value="brief">핵심만 간결하게</option></select></div><div><label for="hook">표지 문구</label><select id="hook"><option value="num">숫자형</option><option value="ask">질문형</option><option value="check">체크리스트형</option></select></div></div>
+<div class="opt"><div><label for="count">장수</label><select id="count"><option>6</option><option>7</option><option selected>8</option><option>10</option></select></div><div><label for="size">크기</label><select id="size"><option value="1350">세로 4:5</option><option value="1440">세로 3:4</option><option value="1080">정사각 1:1</option></select></div></div>
+<div><label>색상 선택</label><div class="sws" id="sws" role="group" aria-label="색상 조합"><button type="button" style="background:#0F2C59" data-p="0" aria-pressed="true" aria-label="남색" title="남색"></button><button type="button" style="background:#FFD23C" data-p="1" aria-pressed="false" aria-label="간판 노랑" title="간판 노랑"></button><button type="button" style="background:#FFFFFF" data-p="2" aria-pressed="false" aria-label="흰색" title="흰색"></button><button type="button" style="background:#14532D" data-p="3" aria-pressed="false" aria-label="초록" title="초록"></button><button type="button" style="background:#E0F2FE" data-p="4" aria-pressed="false" aria-label="하늘" title="하늘"></button><button type="button" style="background:#FCE7F3" data-p="5" aria-pressed="false" aria-label="연분홍" title="연분홍"></button><button type="button" style="background:#1F2937" data-p="6" aria-pressed="false" aria-label="먹색" title="먹색"></button><button type="button" style="background:#4C1D95" data-p="7" aria-pressed="false" aria-label="보라" title="보라"></button></div></div>
+<div class="cols"><label><input type="color" id="c0" value="#0F2C59">배경</label><label><input type="color" id="c1" value="#1E3A8A">내용 칸</label><label><input type="color" id="c2" value="#FFFFFF">글자</label><label><input type="color" id="c3" value="#F59E0B">강조</label></div><button class="btn w" id="fixc" type="button" style="min-height:40px">글자색 자동 맞춤</button>
 <div><label for="mode">생성 방식</label><select id="mode"><option value="base">기본 생성 (무료, SK부동산 자료)</option><option value="ai">AI 생성 (본인 API 키 필요)</option></select></div>
-<div id="kw" hidden><label for="key">Anthropic API 키</label><input id="key" type="password" autocomplete="off" spellcheck="false"><p class="small" style="margin-top:6px">본인의 키만 입력하세요. 키는 저장하지 않으며 Anthropic 서버로만 전송됩니다. 사용 요금은 키 소유자에게 청구됩니다.</p></div>
+<div id="kw" hidden><label for="key">Anthropic API 키</label><input id="key" type="password" autocomplete="off" spellcheck="false"><p class="small" style="margin-top:6px">본인의 키만 입력하세요. 키는 저장하지 않으며 Anthropic 서버로만 전송됩니다. 입력한 주제와 경험도 함께 전송됩니다. 사용 요금은 키 소유자에게 청구됩니다.</p></div>
 <button class="btn a" id="go" type="submit">카드뉴스 만들기</button><div id="msg" aria-live="polite"></div></form>
 <div><div class="card empty" id="empty"><span class="ms " aria-hidden="true">view_carousel</span><p>주제를 입력하면 이곳에 카드뉴스가 나타납니다.</p></div>
-<div id="out" hidden><p class="note" id="src"></p><div class="toolbar"><button class="btn" id="zip" type="button">전체 이미지 저장 (ZIP)</button><button class="btn w" id="cap" type="button">게시글 문구 복사</button><a class="btn w" href="https://www.instagram.com/" target="_blank" rel="noopener">인스타그램 열기</a></div><div class="cards" id="cards"></div>
-<div class="card f" style="margin-top:20px"><label for="cp">게시글 문구</label><textarea id="cp" rows="8"></textarea></div></div></div></div></section>
+<div id="out" hidden><p class="note" id="src"></p><div class="toolbar"><button class="btn" id="zip" type="button">전체 이미지 저장 (ZIP)</button><button class="btn w" id="cap" type="button">게시글 문구 복사</button><button class="btn w" id="altc" type="button">대체 텍스트 복사</button><a class="btn w" href="https://www.instagram.com/" target="_blank" rel="noopener">인스타그램 열기</a></div><div class="cards" id="cards"></div>
+<div class="g2" style="margin-top:20px"><div class="card f"><label for="cp">게시글 문구</label><textarea id="cp" rows="14"></textarea><label for="al" style="margin-top:14px">대체 텍스트 (카드별)</label><textarea id="al" rows="6" readonly></textarea></div><div class="card f"><h3>노출 기준 점검표</h3><p class="sc" id="score"></p><ul class="ck" id="ck"></ul><p class="small" style="margin-top:14px">인스타그램이 설명한 주요 신호(시청 시간, 도달 대비 좋아요, 도달 대비 공유)와 검색 안내를 바탕으로 한 구성입니다. 노출 순위를 보장하지 않습니다.</p></div></div></div></div></div></section>
 </main>
 <footer class="end"><div class="in"><div class="vow"><span class="ms " aria-hidden="true">verified_user</span><h3>수익을 약속하지 않습니다. 확인한 사실과 위험을 함께 설명합니다.</h3></div><div class="ft"><div><h3>SK부동산 공인중개사사무소</h3><p>관악구 원투룸, 상가, 오피스텔, 아파트 매매·전세·월세 중개</p></div><div><p>상호 <b>SK부동산</b> · 개업공인중개사 <span data-s="ceo"></span> · 설립 2023년 · 대표전화 <b>02-xxxx-xxxxx</b></p><p>소재지 <span data-s="address"></span> · 도로명주소 <span data-s="roadAddress"></span></p><p>중개사무소 등록번호 <span data-s="regNo"></span> · 사업자등록번호 <span data-s="bizNo"></span> · 손해배상책임 보장 <span data-s="insurance"></span></p></div></div><p class="cp">법령, 세금, 대출 안내는 일반 정보입니다. 계약 시점에 관계기관에서 다시 확인해 주세요. © 2026 SK부동산</p></div></footer>
-<script src="data/site-config.js"></script><script src="data/faq-data.js"></script><script src="assets/studio.js?v=2"></script>
+<script src="data/site-config.js"></script><script src="data/faq-data.js"></script><script src="assets/studio.js?v=8"></script><script src="assets/cards.js?v=8"></script>
 <script>
 document.querySelectorAll('[data-s]').forEach(function(e){var v=SITE[e.dataset.s];if(v)e.textContent=v;else e.innerHTML='<span class="need">확인 필요</span>'});
-var KIND='cards';function opts(){return{count:+$('count').value}}
+var ENGINE=Cards,PRE=[["#0F2C59", "#1E3A8A", "#FFFFFF", "#F59E0B"], ["#FFD23C", "#FFFFFF", "#14213D", "#1D48B5"], ["#FFFFFF", "#EFF4FF", "#0F172A", "#B45309"], ["#14532D", "#166534", "#FFFFFF", "#FDE68A"], ["#E0F2FE", "#FFFFFF", "#0C2340", "#0369A1"], ["#FCE7F3", "#FFFFFF", "#500724", "#BE185D"], ["#1F2937", "#374151", "#FFFFFF", "#FBBF24"], ["#4C1D95", "#5B21B6", "#FFFFFF", "#FDE68A"]];function opts(){return{count:+$('count').value,tone:$('tone').value,hook:$('hook').value,keywords:Studio.keywords($('kws').value)}}
 var $=function(i){return document.getElementById(i)},data=null,busy=false;
 function msg(t,c){$('msg').innerHTML=t?'<p class="msg '+(c||'')+'">'+Studio.esc(t)+'</p>':''}
+function checks(R,el,sc){var n=R.filter(function(r){return r.ok}).length;$(sc).textContent=n+' / '+R.length+' 충족';$(el).innerHTML=R.map(function(r){return '<li class="'+(r.ok?'ok':'no')+'"><span class="ms" aria-hidden="true">'+(r.ok?'check_circle':'error')+'</span><span><b>'+Studio.esc(r.name)+(r.ok?'':' (확인 필요)')+'</b>'+(r.tip?' '+Studio.esc(r.tip):'')+'</span></li>'}).join('')}
 document.querySelector('#gf .chips').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){$('topic').value=e.target.textContent;$('gf').requestSubmit()}});
 $('mode').addEventListener('change',function(){$('kw').hidden=$('mode').value!=='ai';$('key').required=$('mode').value==='ai'});
 $('gf').addEventListener('submit',async function(e){e.preventDefault();if(busy)return;var t=$('topic').value.trim();if(!t)return;busy=true;$('go').disabled=true;
- try{var r;if($('mode').value==='ai'){msg('AI가 작성하고 있습니다. 1분 정도 걸릴 수 있습니다.');r=await Studio.ai(KIND,t,opts(),$('key').value.trim())}else r=Studio[KIND](t,opts());
+ try{var r;if($('mode').value==='ai'){msg('AI가 작성하고 있습니다. 1분 이상 걸릴 수 있습니다.');r=await ENGINE.ai(t,opts(),$('key').value.trim())}else r=ENGINE.base(t,opts());
  if(!r){msg('SK부동산 자료에 이 주제의 내용이 없습니다. 사실이 아닌 내용을 만들지 않기 위해 글을 생성하지 않았습니다. 예시 주제처럼 바꾸거나 AI 생성을 사용하세요.','w')}
- else{data=r;data.topic=t;msg(Studio.caution(t)||'만들었습니다. 내용을 확인하고 고쳐 쓰세요.',Studio.caution(t)?'w':'');await show()}}
+ else{data=r;data.topic=t;var w=[];if(r.dropped.length)w.push('주제와 관련이 확인되지 않은 키워드는 넣지 않았습니다: '+r.dropped.join(', '));if(Studio.caution(t))w.push(Studio.caution(t));await show();msg(w.join(' ')||'만들었습니다. 점검표를 보고 고쳐 쓰세요.',w.length?'w':'')}}
  catch(err){msg(err.message||'생성하지 못했습니다. 다시 시도하세요.','e')}busy=false;$('go').disabled=false});
 
-var TH={navy:{bg:'#0F2C59',fg:'#FFFFFF',sub:'#D8E2FF',ac:'#F59E0B',box:'#1E3A8A'},sign:{bg:'#FFD23C',fg:'#14213D',sub:'#14213D',ac:'#2450C4',box:'#FFFFFF'},white:{bg:'#FFFFFF',fg:'#0F172A',sub:'#334155',ac:'#B45309',box:'#EFF4FF'}};
 var HF='Manrope,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif',W=1080,M=90;
+function C(i){return $('c'+i).value}
+function lum(h){var c=[1,3,5].map(function(i){var v=parseInt(h.substr(i,2),16)/255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+function ratio(a,b){var x=lum(a),y=lum(b);return(Math.max(x,y)+.05)/(Math.min(x,y)+.05)}
+function minC(){return Math.min(ratio(C(2),C(0)),ratio(C(2),C(1)),ratio(C(3),C(0)))}
 function wrap(g,t,w){var out=[];String(t).split('\n').forEach(function(par){var line='';par.split(' ').forEach(function(wd){var n=line?line+' '+wd:wd;if(g.measureText(n).width<=w){line=n;return}if(line){out.push(line);line=''}while(g.measureText(wd).width>w){var i=wd.length-1;while(i>1&&g.measureText(wd.slice(0,i)).width>w)i--;out.push(wd.slice(0,i));wd=wd.slice(i)}line=wd});out.push(line)});return out}
-// 영역에 맞을 때까지 글자를 줄인다. 최소 크기에서도 넘치면 over=true
 function fit(g,t,w,h,max,min,wt,lh,bal){for(var s=max;;s-=2){g.font=wt+' '+s+'px '+HF;var L=wrap(g,t,w),o=L.length*s*lh>h;if(!o||s<=min){if(bal&&L.length>1)for(var lo=Math.max(w*.45,Math.max.apply(null,String(t).split(/\s+/).map(function(q){return g.measureText(q).width}))),x=w-20;x>=lo;x-=20){var B=wrap(g,t,x);if(B.length>L.length)break;L=B}return{s:s,L:L,lh:lh,h:L.length*s*lh,over:o}}}}
 function put(g,f,x,y,col,wt){g.font=wt+' '+f.s+'px '+HF;g.fillStyle=col;f.L.forEach(function(l,i){g.fillText(l,x,y+f.s*.88+i*f.s*f.lh+(f.lh-1)*f.s/2)})}
 function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
-function draw(cv,c,i,n){var H=+$('size').value,t=TH[$('theme').value],g=cv.getContext('2d'),over=false;cv.width=W;cv.height=H;g.fillStyle=t.bg;g.fillRect(0,0,W,H);g.textBaseline='alphabetic';g.textAlign='left';
- if($('theme').value==='sign'){g.strokeStyle='#2450C4';g.lineWidth=14;g.strokeRect(37,37,W-74,H-74)}
- g.font='700 34px '+HF;g.fillStyle=t.ac;g.fillText('SK부동산',M,M+46);g.textAlign='right';g.fillStyle=t.sub;g.font='600 28px '+HF;g.fillText((i+1)+' / '+n,W-M,M+44);g.textAlign='left';
- var top=M+110,bot=H-M-70,w=W-M*2,f,b;
- if(c.kind==='cover'){f=fit(g,c.title,w,(bot-top)*.6,104,52,'700',1.25,1);b=fit(g,c.body,w,(bot-top)*.25,46,30,'600',1.4);var y=top+(bot-top-f.h-b.h-70)/2;g.fillStyle=t.ac;g.fillRect(M,y-34,110,12);put(g,f,M,y+10,t.fg,'700');put(g,b,M,y+f.h+56,t.sub,'600')}
- else{f=fit(g,c.title,w,(bot-top)*.34,66,42,'700',1.28,1);put(g,f,M,top,t.fg,'700');var by=top+f.h+44,bh=bot-by;rr(g,M,by,w,bh,20);g.fillStyle=t.box;g.fill();b=fit(g,c.body,w-110,bh-100,50,28,'600',1.55);put(g,b,M+55,by+50,$('theme').value==='navy'?'#FFFFFF':t.sub,'600')}
- over=f.over||b.over;g.font='400 26px '+HF;g.fillStyle=t.sub;g.fillText(SITE.phone+'  ·  '+Studio.AS_OF+' 기준',M,H-M+4);return over}
-function redraw(){if(!data)return;data.cards.forEach(function(c,i){var el=$('cards').children[i],o=draw(el.querySelector('canvas'),c,i,data.cards.length);el.querySelector('.ov').hidden=!o})}
-async function fonts(){try{var t=data.cards.map(function(c){return c.title+c.body}).join('')+'SK부동산기준';await Promise.race([Promise.all(['400','600','700'].map(function(w){return document.fonts.load(w+' 40px "Noto Sans KR"',t)}).concat([document.fonts.load('700 40px Manrope','0')])),new Promise(function(r){setTimeout(r,5000)})])}catch(e){}}
+function draw(cv,c,i,n){var H=+$('size').value,g=cv.getContext('2d'),bg=C(0),box=C(1),fg=C(2),ac=C(3);cv.width=W;cv.height=H;g.fillStyle=bg;g.fillRect(0,0,W,H);g.textBaseline='alphabetic';g.textAlign='left';
+ g.font='700 34px '+HF;g.fillStyle=ac;g.fillText('SK부동산',M,M+46);g.textAlign='right';g.fillStyle=fg;g.font='600 28px '+HF;g.fillText((i+1)+' / '+n,W-M,M+44);g.textAlign='left';
+ var top=M+110,bot=H-M-80,w=W-M*2,f,b;
+ if(c.kind==='cover'){f=fit(g,c.title,w,(bot-top)*.6,104,52,'700',1.25,1);b=fit(g,c.body,w,(bot-top)*.25,46,30,'600',1.4);var y=top+(bot-top-f.h-b.h-70)/2;g.fillStyle=ac;g.fillRect(M,y-34,110,12);put(g,f,M,y+10,fg,'700');put(g,b,M,y+f.h+56,fg,'600')}
+ else{f=fit(g,c.title,w,(bot-top)*.34,66,42,'700',1.28,1);put(g,f,M,top,fg,'700');g.fillStyle=ac;g.fillRect(M,top+f.h+16,80,8);var by=top+f.h+54,bh=bot-by;rr(g,M,by,w,bh,20);g.fillStyle=box;g.fill();b=fit(g,c.body,w-110,bh-100,50,28,'600',c.kind==='check'||c.kind==='list'?1.75:1.55);put(g,b,M+55,by+50,fg,'600')}
+ g.font='400 26px '+HF;g.fillStyle=fg;g.fillText(SITE.phone+'  ·  '+Studio.AS_OF+' 기준',M,H-M+4);if(i<n-1){g.textAlign='right';g.font='700 28px '+HF;g.fillStyle=ac;g.fillText('다음 →',W-M,H-M+4);g.textAlign='left'}return f.over||b.over}
+var over=false;
+function redraw(){if(!data)return;over=false;data.cards.forEach(function(c,i){var el=$('cards').children[i],o=draw(el.querySelector('canvas'),c,i,data.cards.length);el.querySelector('canvas').setAttribute('aria-label',c.title+'. '+c.body);el.querySelector('.ov').hidden=!o;over=over||o});Cards.fin(data);$('al').value=data.alts.join('\n');audit()}
+function audit(){if(!data)return;checks(Cards.review({cards:data.cards,caption:$('cp').value,kw:data.kw,tags:($('cp').value.match(/#[^\s#]+/g)||[]).length,over:over,contrast:minC()}),'ck','score')}
+async function fonts(){try{var t=data.cards.map(function(c){return c.title+c.body}).join('')+'SK부동산기준다음';await Promise.race([Promise.all(['400','600','700'].map(function(w){return document.fonts.load(w+' 40px "Noto Sans KR"',t)}).concat([document.fonts.load('700 40px Manrope','0')])),new Promise(function(r){setTimeout(r,5000)})])}catch(e){}}
 async function show(){$('empty').hidden=true;$('out').hidden=false;$('src').textContent=data.source;$('cp').value=data.caption+'\n\n'+data.hashtags.map(function(t){return '#'+t}).join(' ');
- $('cards').innerHTML=data.cards.map(function(c,i){return '<div class="card"><canvas role="img" aria-label="카드 '+(i+1)+'"></canvas><p class="msg w ov" hidden>글이 카드보다 깁니다. 줄여 주세요.</p><label for="t'+i+'">제목</label><textarea id="t'+i+'" data-i="'+i+'" data-k="title" rows="2">'+Studio.esc(c.title)+'</textarea><label for="b'+i+'">내용</label><textarea id="b'+i+'" data-i="'+i+'" data-k="body" rows="4">'+Studio.esc(c.body)+'</textarea><button class="btn w" data-s="'+i+'" type="button">이 이미지 저장</button></div>'}).join('');await fonts();redraw()}
+ $('cards').innerHTML=data.cards.map(function(c,i){return '<div class="card"><canvas role="img"></canvas><p class="msg w ov" hidden>글이 카드보다 깁니다. 줄여 주세요.</p><label for="t'+i+'">제목</label><textarea id="t'+i+'" data-i="'+i+'" data-k="title" rows="2">'+Studio.esc(c.title)+'</textarea><label for="b'+i+'">내용</label><textarea id="b'+i+'" data-i="'+i+'" data-k="body" rows="4">'+Studio.esc(c.body)+'</textarea><button class="btn w" data-s="'+i+'" type="button">이 이미지 저장</button></div>'}).join('');await fonts();redraw()}
 $('cards').addEventListener('input',async function(e){var d=e.target.dataset;if(!d.k)return;data.cards[d.i][d.k]=e.target.value;redraw();await fonts();redraw()});
-['size','theme'].forEach(function(k){$(k).addEventListener('change',redraw)});
+$('size').addEventListener('change',redraw);$('cp').addEventListener('input',audit);
+function press(i){$('sws').querySelectorAll('button').forEach(function(b,k){b.setAttribute('aria-pressed',k===i)})}
+$('sws').addEventListener('click',function(e){var i=e.target.dataset.p;if(i===undefined)return;PRE[i].forEach(function(v,k){$('c'+k).value=v.toLowerCase()});press(+i);redraw()});
+[0,1,2,3].forEach(function(i){$('c'+i).addEventListener('input',function(){press(-1);redraw()})});
+// 배경은 그대로 두고 글자·강조·내용 칸을 읽기 쉬운 조합으로 맞춘다
+$('fixc').onclick=function(){var bg=C(0),dark=ratio('#ffffff',bg)>=4.5||ratio('#ffffff',bg)>=ratio('#000000',bg),fg=dark?'#ffffff':(ratio('#0f172a',bg)>=4.5?'#0f172a':'#000000');$('c2').value=fg;if(ratio(fg,C(1))<4.5)$('c1').value=dark?(ratio(fg,bg)>=4.5?bg:'#0f172a'):'#ffffff';if(ratio(C(3),bg)<4.5)$('c3').value=dark?(ratio('#fde68a',bg)>=4.5?'#fde68a':'#ffffff'):(ratio('#1e3a8a',bg)>=4.5?'#1e3a8a':fg);press(-1);redraw();if(!data)msg('글자색을 맞췄습니다.')};
 function blob(i){return new Promise(function(ok,no){$('cards').children[i].querySelector('canvas').toBlob(function(b){b?ok(b):no(new Error('이미지를 만들지 못했습니다.'))},'image/png')})}
 function nm(i){return Studio.fname(data.topic)+'_'+String(i+1).padStart(2,'0')+'.png'}
 $('cards').addEventListener('click',async function(e){var i=e.target.dataset.s;if(i!==undefined){try{Studio.save(await blob(+i),nm(+i))}catch(x){msg(x.message,'e')}}});
@@ -71,9 +84,9 @@ function zipBlob(F){var p=[],cd=[],off=0,now=new Date(),dt=((now.getFullYear()-1
  F.forEach(function(f){var n=new TextEncoder().encode(f.name),c=crc(f.data),h=function(sig,ex){var v=new DataView(new ArrayBuffer(ex?46:30)),o=ex?2:0;v.setUint32(0,sig,true);if(ex)v.setUint16(4,20,true);v.setUint16(4+o,20,true);v.setUint16(6+o,0x800,true);v.setUint16(10+o,tm,true);v.setUint16(12+o,dt,true);v.setUint32(14+o,c,true);v.setUint32(18+o,f.data.length,true);v.setUint32(22+o,f.data.length,true);v.setUint16(26+o,n.length,true);if(ex)v.setUint32(42,off,true);return new Uint8Array(v.buffer)};
  var l=h(0x04034b50);p.push(l,n,f.data);cd.push(h(0x02014b50,1),n);off+=30+n.length+f.data.length});
  var cs=cd.reduce(function(a,x){return a+x.length},0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,F.length,true);e.setUint16(10,F.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);return new Blob(p.concat(cd,[new Uint8Array(e.buffer)]),{type:'application/zip'})}
-async function makeZip(){var F=[];for(var i=0;i<data.cards.length;i++)F.push({name:nm(i),data:new Uint8Array(await(await blob(i)).arrayBuffer())});F.push({name:'caption.txt',data:new TextEncoder().encode('﻿'+$('cp').value)});return zipBlob(F)}
+async function makeZip(){var F=[];for(var i=0;i<data.cards.length;i++)F.push({name:nm(i),data:new Uint8Array(await(await blob(i)).arrayBuffer())});F.push({name:'caption.txt',data:new TextEncoder().encode('﻿'+$('cp').value)},{name:'alt-text.txt',data:new TextEncoder().encode('﻿'+$('al').value)});return zipBlob(F)}
 $('zip').onclick=async function(){try{Studio.save(await makeZip(),Studio.fname(data.topic)+'_카드뉴스.zip')}catch(x){msg(x.message,'e')}};
-$('cap').onclick=function(){Studio.copy($('cp').value,this)};
+$('cap').onclick=function(){Studio.copy($('cp').value,this)};$('altc').onclick=function(){Studio.copy($('al').value,this)};
 </script>
 </body>
 </html>
